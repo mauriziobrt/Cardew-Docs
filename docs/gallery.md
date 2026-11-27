@@ -13,8 +13,7 @@ Explore some of Cardew's applications
 
 Use the system's phsyics to build interactive systems.
 
-+++
-
+```{card-footer}
 [Music with physics](examples/playing-with-physics.md)
 :::
 
@@ -26,8 +25,7 @@ Use the system's phsyics to build interactive systems.
 
 Notate in rhizomatic ways, create, write and play.
 
-+++
-
+```{card-footer}
 [Create interactive scores](examples/writing-scores.md)
 :::
 
@@ -39,8 +37,8 @@ Notate in rhizomatic ways, create, write and play.
 
 Explore and manipulate networked data.
 
-+++
 
+```{card-footer}
 [Bibliometrics Exploration](examples/exploring-data.md)
 :::
 
@@ -52,8 +50,8 @@ Explore and manipulate networked data.
 
 Composition based on trajectories over linked data.
 
-+++
 
+```{card-footer}
 [Composing with Cardew](examples/the-wing.md)
 :::
 
